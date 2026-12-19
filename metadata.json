@@ -1,0 +1,6 @@
+{
+  "name": "IntelVault TH — ศูนย์ข่าวกรองและรับแจ้งเบาะแสลับ",
+  "description": "ระบบสืบสวนหาข่าวและรับแจ้งเบาะแสลับแบบไม่เปิดเผยตัวตน พร้อมโครงสร้างฐานข้อมูลรูปแบบ Google Drive วิเคราะห์ข้อมูลด้วย AI แผนที่ Google Maps ส่งออกเข้า LINE ผังเชื่อมโยงเครือข่าย และส่งออกรายงาน PDF/Word",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
